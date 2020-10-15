@@ -2,7 +2,7 @@ Sections
 
 Backup & Recovery
 
-DataGuard
+[DataGuard](https://github.com/vladyi74/TestGit/wiki/Dataguard)
 
 General
 
